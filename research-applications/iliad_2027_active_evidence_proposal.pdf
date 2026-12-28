@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4870 >>
+stream
+BT /F2 13 Tf 43 796.0 Td (ACTIVE EVIDENCE AND MISSING OPERATIONS) Tj ET
+BT /F1 8.7 Tf 43 778.0 Td (Six-month alignment research proposal | Syeda Mahnoor Bukhari | Islamabad, Pakistan) Tj ET
+BT /F1 8.7 Tf 43 765.6 Td (Contact: am.statementforge@gmail.com | Research profile: github.com/am-selenephose) Tj ET
+BT /F2 10 Tf 43 753.2 Td (RESEARCH QUESTION) Tj ET
+BT /F1 8.7 Tf 43 737.2 Td (When an agent lacks a needed executable operation or encounters unknown semantics,) Tj ET
+BT /F1 8.7 Tf 43 724.8 Td (can active evidence selection plus typed operation synthesis outperform simple) Tj ET
+BT /F1 8.7 Tf 43 712.4 Td (search, fixed rules and random exploration under STRICT matched budgets? The) Tj ET
+BT /F1 8.7 Tf 43 700.0 Td (claim is narrow, experimentally falsifiable and not a consciousness claim.) Tj ET
+BT /F2 10 Tf 43 687.6 Td (WHY THIS MATTERS FOR ALIGNMENT) Tj ET
+BT /F1 8.7 Tf 43 671.6 Td (Systems that invent tool operations can act beyond the evidence they possess.) Tj ET
+BT /F1 8.7 Tf 43 659.2 Td (An apparently improving model may simply spend more time, queries or evaluator) Tj ET
+BT /F1 8.7 Tf 43 646.8 Td (calls. We will test whether explicit uncertainty, discriminating observations) Tj ET
+BT /F1 8.7 Tf 43 634.4 Td (and abstention yield real held-out gains without unsafe confident errors.) Tj ET
+BT /F2 10 Tf 43 622.0 Td (PRIOR WORK AND WHAT IS NEW) Tj ET
+BT /F1 8.7 Tf 43 606.0 Td (I have conducted bounded NAQSH/SIFR native language experiments, MIZAN) Tj ET
+BT /F1 8.7 Tf 43 593.6 Td (dependent-evidence research, RABT nonstationary feedback experiments and) Tj ET
+BT /F1 8.7 Tf 43 581.2 Td (EvidenceBound verification tooling. Negative results show neural or memory) Tj ET
+BT /F1 8.7 Tf 43 568.8 Td (systems losing to strong random and frozen-rule baselines. The NEW project) Tj ET
+BT /F1 8.7 Tf 43 556.4 Td (will prospectively register a held-out cross-family benchmark and comparisons.) Tj ET
+BT /F2 10 Tf 43 544.0 Td (EXPERIMENTS AND AUDITABLE COMPARATORS) Tj ET
+BT /F1 8.7 Tf 43 528.0 Td (Construct frozen finite operation-discovery tasks withholding whole operator) Tj ET
+BT /F1 8.7 Tf 43 515.6 Td (families. Compare enumerative search, fixed catalogs, random proposals,) Tj ET
+BT /F1 8.7 Tf 43 503.2 Td (model-assisted proposals and an evidence-gated active planner. Match tokens,) Tj ET
+BT /F1 8.7 Tf 43 490.8 Td (wall-clock, observation budget, retries, seeds and tool access. Require typed) Tj ET
+BT /F1 8.7 Tf 43 478.4 Td (execution and independent oracle agreement for candidate operation correctness.) Tj ET
+BT /F1 8.7 Tf 43 466.0 Td (Track invalid actions and justified abstention independently of solved tasks.) Tj ET
+BT /F2 10 Tf 43 453.6 Td (PRIMARY METRIC, FAILURE GATES AND COUNTEREVIDENCE) Tj ET
+BT /F1 8.7 Tf 43 437.6 Td (Primary: unseen operator-family tasks solved within budget. Target at least 10) Tj ET
+BT /F1 8.7 Tf 43 425.2 Td (percentage points over the strongest non-learning baseline, with a paired) Tj ET
+BT /F1 8.7 Tf 43 412.8 Td (uncertainty interval excluding zero across seeds. Report success per token and) Tj ET
+BT /F1 8.7 Tf 43 400.4 Td (per observation. Failure to beat search, leaks across heldout families,) Tj ET
+BT /F1 8.7 Tf 43 388.0 Td (unreproducible cross-runtime results or inflated certainty falsifies the claim.) Tj ET
+BT /F2 10 Tf 43 375.6 Td (SIX-MONTH EXECUTION PLAN) Tj ET
+BT /F1 8.7 Tf 43 359.6 Td (Months 1-2: preregister and freeze tasks, controls, split and critique protocol.) Tj ET
+BT /F1 8.7 Tf 43 347.2 Td (Months 3-4: run matched-budget learners and rule/search baselines with ablations.) Tj ET
+BT /F1 8.7 Tf 43 334.8 Td (Month 5: independent replication on a new model or execution environment.) Tj ET
+BT /F1 8.7 Tf 43 322.4 Td (Month 6: open methods, failure catalog, bounded benchmark and preprint.) Tj ET
+BT /F2 10 Tf 43 310.0 Td (FUNDING AND IP BOUNDARY) Tj ET
+BT /F1 8.7 Tf 43 294.0 Td (Request discussion of up to $60,000 over six months for investigator time,) Tj ET
+BT /F1 8.7 Tf 43 281.6 Td (matched compute, evaluation engineering and independent replication review.) Tj ET
+BT /F1 8.7 Tf 43 269.2 Td (No funding commitment is assumed. Pre-existing private platform source,) Tj ET
+BT /F1 8.7 Tf 43 256.8 Td (unreleased algorithms and commercial interfaces stay outside this release.) Tj ET
+BT /F1 8.7 Tf 43 244.4 Td (Any separately funded work or overlapping costs will be disclosed. AI tools) Tj ET
+BT /F1 8.7 Tf 43 232.0 Td (assisted drafting; the author is responsible for factual and methodological review.) Tj ET
+BT /F2 10 Tf 43 219.6 Td (PUBLIC EVIDENCE) Tj ET
+BT /F1 8.7 Tf 43 203.6 Td (MIZAN: doi.org/10.5281/zenodo.24875702 and doi.org/10.5281/zenodo.25668771.) Tj ET
+BT /F1 8.7 Tf 43 191.2 Td (NAQSH: doi.org/10.5281/zenodo.25695665; RABT: zenodo.25700276.) Tj ET
+BT /F1 8.7 Tf 43 178.8 Td (Public project: github.com/am-selenephose/evidencebound-runtime) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000005172 00000 n 
+0000005242 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5317
+%%EOF
