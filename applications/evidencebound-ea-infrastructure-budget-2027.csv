@@ -1,0 +1,9 @@
+Category,Expense,Period months,Amount USD,Notes
+Lead research,PI research and project management (tax inclusive),12,72000,Individual research stipend inclusive of applicable self-employment and income tax assumptions
+Engineering,Open-source evaluation engineering contractor,8,48000,Milestone-based engineering and audit interface implementation
+Pilots,Independent evaluation participants and audit pilots,12,18000,External pilot contracting conditional on selection
+Compute,Cloud compute and secure storage,12,16000,Performance and robustness testing beyond local RTX 5090
+Replication,Independent technical and statistical review,12,10000,External expert critique and validation
+Documentation,Research documentation and pilot onboarding,12,8000,Public guides and evaluator training material
+Contingency,Explicit restricted contingency reserve,12,8000,Released only against documented project needs
+TOTAL,Total requested,,180000,12 month independent infrastructure pilot; no double-funded budget items
