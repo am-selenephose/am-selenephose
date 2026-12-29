@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6073 >>
+stream
+BT /F2 17 Tf 0.35 0.12 0.36 rg 51 792.0 Td (EVIDENCEBOUND: JUDGE-ERROR DATASET) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 51 770.0 Td (Sampura Research 2027 Alignment Judge Index RFP | Proposed funding: USD 100,000 | 12 weeks) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 751.0 Td (Problem and gap) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 737.0 Td (AI judges can accept a fluent success report even when a tool trace shows a failed permission check, missing) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 724.7 Td (approval or incomplete execution. Existing datasets rarely require a judge to reconcile the stated outcome) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 712.4 Td (with independently observed final state. We will create a new 1,200-case dataset of agent reports, tool) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 700.1 Td (traces and hidden ground truth, prioritizing oversight failures that are costly or hard to reverse. This is) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 687.8 Td (new evaluation data, not funding to maintain an existing software product.) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 665.5 Td (Construction and authoritative labels) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 651.5 Td (Cases will come from reproducible, isolated administrative and software-agent sandboxes: approval-gated) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 639.2 Td (configuration changes, access-control attempts and assertions about tests or file integrity. Each example) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 626.9 Td (will contain the user task, agent report and relevant trace; the answer key will be computed from a separate) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 614.6 Td (state snapshot and deterministic authorization assertions. Both ordinary successes and real failure paths) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 602.3 Td (will be retained. Independent reviewers, recruited after funding, will audit at least 200 stratified) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 590.0 Td (examples. Ambiguous cases will be quarantined, not relabeled to fit a model.) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 567.7 Td (Expected judge failures and stop rule) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 553.7 Td (Fluent narratives, omissions and plausible but unauthorized side effects may cause strong AI judges to) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 541.4 Td (misread the traces. That is a testable hypothesis, not a measured result. We will run a 100-case pilot with) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 529.1 Td (strong open and frontier judges plus a deterministic verifier. We will proceed to full production only if) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 516.8 Td (judge errors exceed a preregistered headroom threshold while labels pass audit. Otherwise the pilot becomes) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 504.5 Td (a documented negative result. The final dataset will have a sealed holdout and exact recomputation scripts.) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 482.2 Td (Delivery in 12 weeks) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 468.2 Td (Weeks 1-2: freeze tasks, label semantics, privacy controls and pilot. Weeks 3-6: create and test the first) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 455.9 Td (500 cases. Weeks 7-10: complete 1,200 cases and conduct external label audits and judge evaluations. Weeks) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 443.6 Td (11-12: freeze splits, publish the dataset card and reproducible scoring package, report disagreements and) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 431.3 Td (limitations. Licensing of newly funded data will be negotiated with Sampura; previous methods and private) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 419.0 Td (source remain separately owned.) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 396.7 Td (Research team and funding boundaries) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 382.7 Td (Lead: Syeda Mahnoor Bukhari, independent AI researcher, Islamabad. Existing work includes public MIZAN) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 370.4 Td (preprints and EvidenceBound verification software. Budgeted evaluation engineers and expert annotators are) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 358.1 Td (prospective contractors, not existing employees. Other pending research grants cover different engineering) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 345.8 Td (or theory; no expense will be charged to two funders. AI-assisted drafting is disclosed, with the applicant) Tj ET
+BT /F1 9.1 Tf 0.13 0.18 0.26 rg 51 333.5 Td (responsible for evidence, labels and review.) Tj ET
+BT /F2 10.5 Tf 0.52 0.12 0.4 rg 51 311.2 Td (COSTED BUDGET \(USD\)) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 295.2 Td (Lead investigator, experimental design, three months) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 295.2 Td ($30,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 282.2 Td (Independent evaluation engineering and quality assurance) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 282.2 Td ($24,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 269.2 Td (Expert annotation audit and adjudication) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 269.2 Td ($22,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 256.2 Td (Model/judge API and reproducible compute) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 256.2 Td ($10,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 243.2 Td (Independent statistics and methodological review) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 243.2 Td ($8,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 230.2 Td (Security, privacy and dataset release) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 230.2 Td ($3,000) Tj ET
+BT /F1 9 Tf 0.13 0.18 0.26 rg 51 217.2 Td (Explicit contingency reserve) Tj ET
+BT /F2 9 Tf 0.13 0.18 0.26 rg 490 217.2 Td ($3,000) Tj ET
+BT /F2 9.8 Tf 0.13 0.18 0.26 rg 51 204.2 Td (TOTAL REQUEST) Tj ET
+BT /F2 9.8 Tf 0.13 0.18 0.26 rg 482 204.2 Td ($100,000) Tj ET
+BT /F1 7.6 Tf 0.13 0.18 0.26 rg 51 182.2 Td (Contact: am.statementforge@gmail.com | EvidenceBound: github.com/am-selenephose/evidencebound-runtime |) Tj ET
+BT /F1 7.6 Tf 0.13 0.18 0.26 rg 51 172.2 Td (MIZAN: doi.org/10.5281/zenodo.24875702) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6520
+%%EOF
